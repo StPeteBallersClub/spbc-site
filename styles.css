@@ -582,6 +582,11 @@ section { position: relative; }
 .text-link.inline { display: inline; margin: 0; font: inherit; text-transform: none; letter-spacing: 0; }
 .card-title-lg { font-size: 28px !important; font-family: 'Anton', sans-serif !important; color: var(--sand) !important; letter-spacing: 0.02em !important; }
 
+/* add-to-calendar line under a schedule row */
+.cal-links { margin-top: 6px; font-size: 12.5px; color: var(--muted); }
+.cal-links a { display: inline-block; padding: 7px 2px 3px; color: var(--gold-bright); border-bottom: 1px solid var(--line); }
+.cal-links a:hover { border-color: var(--gold-bright); }
+
 /* schedule pills */
 .pill { font-family: 'Barlow Condensed', sans-serif; font-weight: 700; text-transform: uppercase; letter-spacing: 0.12em; font-size: 12.5px; padding: 8px 14px; border: 1px solid var(--line); white-space: nowrap; justify-self: end; }
 .pill-free { color: var(--sand); }
