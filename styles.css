@@ -11,13 +11,13 @@
   --ink: #0a0a0a;
   --ink-soft: #161616;
   --ink-card: #131313;
-  --gold: #C9A227;
-  --gold-bright: #E8C547;
-  --gold-deep: #8a6d18;
+  --gold: #C49245;
+  --gold-bright: #D9A95B;
+  --gold-deep: #906221;
   --sand: #F5F0E6;
   --paper: #faf7f0;
-  --line: rgba(201, 162, 39, 0.28);
-  --line-soft: rgba(201, 162, 39, 0.14);
+  --line: rgba(196, 146, 69, 0.28);
+  --line-soft: rgba(196, 146, 69, 0.14);
   --muted: #9a958a;
   --text: #d8d2c4;
 }
@@ -138,7 +138,7 @@ section { position: relative; }
 .btn-primary { background: var(--gold); color: var(--ink); }
 .btn-primary:hover { background: var(--gold-bright); border-color: var(--gold-bright); transform: translateY(-2px); }
 .btn-ghost { background: transparent; color: var(--gold-bright); }
-.btn-ghost:hover { background: rgba(201,162,39,0.1); transform: translateY(-2px); }
+.btn-ghost:hover { background: rgba(196,146,69,0.1); transform: translateY(-2px); }
 
 /* ---------- SHARED SECTION HEADERS ---------- */
 .eyebrow {
@@ -197,7 +197,7 @@ section { position: relative; }
   text-transform: uppercase;
   color: var(--sand);
 }
-.hero h1 .gold { color: var(--gold); text-shadow: 0 0 1px rgba(232,197,71,0.5); }
+.hero h1 .gold { color: var(--gold); text-shadow: 0 0 1px rgba(217,169,91,0.5); }
 .hero .tagline {
   font-family: 'Barlow Condensed', sans-serif;
   font-weight: 600;
@@ -221,7 +221,7 @@ section { position: relative; }
 .page-header {
   padding: 70px 0 50px;
   border-bottom: 1px solid var(--line);
-  background: linear-gradient(180deg, rgba(201,162,39,0.07) 0%, transparent 100%);
+  background: linear-gradient(180deg, rgba(196,146,69,0.07) 0%, transparent 100%);
   position: relative;
 }
 .page-header::after {
@@ -289,7 +289,7 @@ section { position: relative; }
 .card {
   border: 1px solid var(--line);
   padding: 26px 24px;
-  background: linear-gradient(160deg, rgba(201,162,39,0.06), transparent);
+  background: linear-gradient(160deg, rgba(196,146,69,0.06), transparent);
   transition: transform 0.18s ease, border-color 0.18s ease;
 }
 .card:hover { transform: translateY(-3px); border-color: var(--gold); }
@@ -352,10 +352,10 @@ section { position: relative; }
 .price-card {
   border: 1px solid var(--line);
   padding: 34px 30px;
-  background: linear-gradient(160deg, rgba(201,162,39,0.06), transparent);
+  background: linear-gradient(160deg, rgba(196,146,69,0.06), transparent);
   position: relative;
 }
-.price-card.feature { border-color: var(--gold); box-shadow: 0 0 0 1px rgba(201,162,39,0.3); }
+.price-card.feature { border-color: var(--gold); box-shadow: 0 0 0 1px rgba(196,146,69,0.3); }
 .price-card .ribbon {
   position: absolute; top: 18px; right: -1px;
   background: var(--gold); color: var(--ink);
@@ -433,7 +433,7 @@ section { position: relative; }
 .cta-banner {
   padding: 70px 0;
   text-align: center;
-  background: linear-gradient(180deg, transparent, rgba(201,162,39,0.08));
+  background: linear-gradient(180deg, transparent, rgba(196,146,69,0.08));
   border-bottom: 1px solid var(--line);
 }
 .cta-banner h2 {
@@ -510,19 +510,19 @@ section { position: relative; }
   background-size: contain;
   background-repeat: no-repeat;
   background-position: center;
-  filter: drop-shadow(0 4px 18px rgba(201,162,39,0.18));
+  filter: drop-shadow(0 4px 18px rgba(196,146,69,0.18));
 }
 @supports (mask-mode: luminance) {
   .gold-crest {
     background-image: linear-gradient(
       120deg,
-      #6e5512 0%,
-      #C9A227 22%,
-      #E8C547 38%,
-      #fff3bf 50%,
-      #E8C547 62%,
-      #C9A227 78%,
-      #6e5512 100%
+      #603C0E 0%,
+      #C49245 22%,
+      #D9A95B 38%,
+      #F8DEAB 50%,
+      #D9A95B 62%,
+      #C49245 78%,
+      #603C0E 100%
     );
     background-size: 250% 250%;
     mask-image: url('spbc-logo.png');
@@ -566,4 +566,93 @@ section { position: relative; }
 
 @media (prefers-reduced-motion: reduce) {
   * { transition: none !important; scroll-behavior: auto !important; }
+}
+
+
+/* =========================================================
+   2027 ADDITIONS
+   ========================================================= */
+.hero-crest { height: 130px; width: auto; margin-bottom: 24px; filter: drop-shadow(0 6px 24px rgba(196,146,69,0.28)); }
+.measure { max-width: 68ch; }
+.benefit-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; margin-top: 26px; }
+.btn-row { display: flex; gap: 14px; flex-wrap: wrap; margin-top: 10px; }
+.btn-row.center { justify-content: center; }
+.text-link { display: inline-block; margin-top: 14px; font-family: 'Barlow Condensed', sans-serif; font-weight: 700; text-transform: uppercase; letter-spacing: 0.12em; font-size: 13px; color: var(--gold-bright); border-bottom: 1px solid var(--line); padding-bottom: 2px; }
+.text-link:hover { border-color: var(--gold-bright); }
+.text-link.inline { display: inline; margin: 0; font: inherit; text-transform: none; letter-spacing: 0; }
+.card-title-lg { font-size: 28px !important; font-family: 'Anton', sans-serif !important; color: var(--sand) !important; letter-spacing: 0.02em !important; }
+
+/* schedule pills */
+.pill { font-family: 'Barlow Condensed', sans-serif; font-weight: 700; text-transform: uppercase; letter-spacing: 0.12em; font-size: 12.5px; padding: 8px 14px; border: 1px solid var(--line); white-space: nowrap; justify-self: end; }
+.pill-free { color: var(--sand); }
+.pill-member { color: var(--ink); background: var(--gold); border-color: var(--gold); }
+a.pill-member:hover { background: var(--gold-bright); }
+.pill-both { color: var(--gold-bright); }
+
+/* session summary list (home) */
+.session-list { border: 1px solid var(--line); background: linear-gradient(160deg, rgba(196,146,69,0.06), transparent); }
+.session-line { display: flex; justify-content: space-between; align-items: center; gap: 18px; padding: 18px 22px; border-bottom: 1px solid var(--line-soft); }
+.session-line:last-child { border-bottom: none; }
+.session-line strong { display: block; font-family: 'Barlow Condensed', sans-serif; font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em; font-size: 18px; color: var(--sand); }
+.session-line span { display: block; font-size: 13px; color: var(--text); margin-top: 3px; line-height: 1.45; }
+.session-line em { font-style: normal; font-family: 'Anton', sans-serif; font-size: 30px; color: var(--gold-bright); line-height: 1; text-align: right; white-space: nowrap; }
+.session-line em small { display: block; font-family: 'Barlow Condensed', sans-serif; font-size: 11px; letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted); margin-top: 4px; }
+
+/* pricing, three across */
+.price-grid.three { grid-template-columns: repeat(3, 1fr); }
+.price-card { display: flex; flex-direction: column; }
+.price-card .sub { min-height: 2.9em; }
+.price-card .facts { list-style: none; margin: 0 0 24px; flex: 1; }
+.price-card .facts li { font-size: 13.5px; color: var(--text); padding: 9px 0; border-bottom: 1px solid var(--line-soft); line-height: 1.45; }
+.price-card .facts li:last-child { border-bottom: none; }
+.price-card .facts strong { color: var(--sand); }
+.terms { margin-top: 26px; display: grid; gap: 10px; }
+.terms p { font-size: 13px; line-height: 1.6; color: var(--text); max-width: 86ch; }
+.terms strong { color: var(--gold-bright); }
+
+/* FAQ */
+.faq { border-top: 1px solid var(--line-soft); }
+.faq details { border-bottom: 1px solid var(--line-soft); }
+.faq summary { cursor: pointer; list-style: none; padding: 18px 34px 18px 0; position: relative; font-family: 'Barlow Condensed', sans-serif; font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em; font-size: 17px; color: var(--sand); }
+.faq summary::-webkit-details-marker { display: none; }
+.faq summary::after { content: "+"; position: absolute; right: 4px; top: 14px; font-family: 'Anton', sans-serif; font-size: 22px; color: var(--gold); }
+.faq details[open] summary::after { content: "–"; }
+.faq summary:focus-visible { outline: 1px solid var(--gold-bright); outline-offset: 2px; }
+.faq p { font-size: 14px; line-height: 1.65; color: var(--text); padding: 0 0 20px; max-width: 72ch; }
+
+/* photos */
+.photo-caption { position: absolute; left: 0; right: 0; bottom: 0; padding: 22px 28px 18px; background: linear-gradient(180deg, transparent, rgba(10,10,10,0.82)); font-family: 'Barlow Condensed', sans-serif; font-weight: 600; text-transform: uppercase; letter-spacing: 0.16em; font-size: 13px; color: var(--sand); text-align: center; }
+.photo-crop img { aspect-ratio: 4 / 5; object-fit: cover; object-position: center 30%; }
+
+/* instagram block */
+.ig-block { display: inline-flex; flex-direction: column; align-items: center; gap: 16px; }
+.ig-title { font-family: 'Anton', sans-serif; font-size: clamp(22px, 4vw, 34px); text-transform: uppercase; color: var(--sand); line-height: 1; }
+.ig-sub { font-family: 'Barlow Condensed', sans-serif; font-weight: 600; text-transform: uppercase; letter-spacing: 0.16em; font-size: 13px; color: var(--muted); }
+
+/* waiver box in forms */
+.waiver-box { border: 1px solid var(--line); background: rgba(196,146,69,0.07); padding: 16px; margin-bottom: 18px; }
+.waiver-title { display: block; font-family: 'Barlow Condensed', sans-serif; font-weight: 700; text-transform: uppercase; letter-spacing: 0.1em; font-size: 13px; color: var(--gold-bright); margin-bottom: 8px; }
+.waiver-box p { font-size: 13px; color: var(--text); line-height: 1.55; margin-bottom: 12px; }
+.waiver-check { display: flex; gap: 10px; align-items: flex-start; margin-top: 14px; }
+.waiver-check input { margin-top: 3px; width: auto; accent-color: var(--gold); }
+.waiver-check label { font-size: 12.5px; color: var(--text); line-height: 1.5; }
+
+[hidden] { display: none !important; }
+
+@media (max-width: 980px) {
+  .price-grid.three { grid-template-columns: 1fr; }
+  .price-card .sub { min-height: 0; }
+}
+@media (max-width: 860px) {
+  .benefit-grid { grid-template-columns: 1fr; }
+  .photo-crop img { aspect-ratio: 4 / 3; }
+}
+@media (max-width: 720px) {
+  .wrap, .nav-inner { padding-left: 18px; padding-right: 18px; }
+  .pill { justify-self: start; }
+  .section-head h2 { white-space: normal; font-size: 21px; }
+  .session-line { padding: 16px; }
+  .session-line em { font-size: 26px; }
+  .hero { padding: 64px 0 54px; }
+  .block { padding: 50px 0; }
 }
