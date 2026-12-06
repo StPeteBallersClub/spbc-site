@@ -661,3 +661,20 @@ a.pill-member:hover { background: var(--gold-bright); }
   .hero { padding: 64px 0 54px; }
   .block { padding: 50px 0; }
 }
+
+/* ---------- LEGAL PAGES (privacy, terms) ---------- */
+.legal h3 {
+  font-family: 'Barlow Condensed', sans-serif; font-weight: 700; text-transform: uppercase;
+  letter-spacing: 0.08em; font-size: 17px; color: var(--gold-bright); margin: 30px 0 10px;
+}
+.legal h3:first-child { margin-top: 0; }
+.legal h4 { font-size: 14px; font-weight: 600; color: var(--sand); margin: 18px 0 6px; }
+.legal p, .legal li { font-size: 14px; line-height: 1.7; color: var(--text); margin-bottom: 12px; }
+.legal ul { padding-left: 22px; margin-bottom: 12px; }
+.legal li { margin-bottom: 6px; }
+.legal strong { color: var(--sand); }
+.legal a { color: var(--gold-bright); border-bottom: 1px solid var(--line); }
+.legal a:hover { border-color: var(--gold-bright); }
+.legal address { font-style: normal; font-size: 14px; line-height: 1.7; color: var(--text); }
+.footer-legal a { color: inherit; transition: color 0.16s ease; }
+.footer-legal a:hover { color: var(--gold-bright); }
