@@ -21,6 +21,40 @@ const SIGNUP_URL = "";
     });
   }
 
+  // Sign-up and contact forms: send in the background and show the result on the page,
+  // so nobody is sent away to the form service's own thank-you page. If the background
+  // request fails for any reason, the form is sent the ordinary way instead.
+  document.querySelectorAll('form[data-ajax-form]').forEach(function (form) {
+    if (!window.fetch || !window.FormData) return;
+    var status = form.querySelector('.form-status');
+    var button = form.querySelector('button[type="submit"]');
+    var sending = false;
+    form.addEventListener('submit', function (event) {
+      event.preventDefault();
+      if (sending) return;
+      sending = true;
+      var label = button ? button.textContent : '';
+      if (button) { button.disabled = true; button.textContent = 'Sending…'; }
+      if (status) { status.hidden = true; status.className = 'form-status'; }
+      fetch(form.action, { method: 'POST', body: new FormData(form), headers: { Accept: 'application/json' } })
+        .then(function (response) {
+          if (!response.ok) throw new Error('Form service answered ' + response.status);
+          form.reset();
+          if (status) {
+            status.textContent = form.dataset.thanks || 'Thanks. We got it and will be in touch.';
+            status.className = 'form-status ok';
+            status.hidden = false;
+          }
+          if (button) button.textContent = 'Sent';
+        })
+        .catch(function () {
+          if (button) { button.disabled = false; button.textContent = label; }
+          sending = false;
+          form.submit();
+        });
+    });
+  });
+
   document.querySelectorAll('[data-year]').forEach(function (el) { el.textContent = new Date().getFullYear(); });
 
   if (SIGNUP_URL) {
