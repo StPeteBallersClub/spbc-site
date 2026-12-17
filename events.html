@@ -16,6 +16,17 @@
 <link rel="canonical" href="https://stpeteballers.com/events.html">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="stylesheet" href="styles.css?v=20261208a">
+<style>
+/* Weekly schedule beside the North Shore photo; stacked on phones. */
+.schedule-split { display: grid; grid-template-columns: 1.55fr 1fr; gap: 38px; align-items: start; }
+.photo-tall img { aspect-ratio: 5 / 6; object-fit: cover; object-position: 38% 40%; }
+/* The caption sits over bright sand here, so its shade starts higher and ends darker. */
+.photo-tall .photo-caption { padding-top: 84px; background: linear-gradient(180deg, transparent, rgba(10,10,10,0.72) 55%, rgba(10,10,10,0.94)); }
+@media (max-width: 860px) {
+  .schedule-split { grid-template-columns: 1fr; gap: 26px; }
+  .photo-tall { max-width: 460px; }
+}
+</style>
 </head>
 <body>
 
@@ -49,7 +60,8 @@
       <h2>Weekly Schedule</h2>
       <span class="rule"></span>
     </div>
-    
+    <div class="schedule-split">
+    <div>
     <div class="event-row">
       <div class="event-when">Thu<small>4 PM – Sunset</small></div>
       <div><div class="event-name">Thursday Sunset Pickup</div><div class="event-meta">Crabby Bill's · St. Pete Beach · all levels welcome</div><div class="cal-links">Add to calendar: <a href="calendar/thursday-sunset-pickup.ics" aria-label="Add Thursday Sunset Pickup to Apple Calendar or Outlook">Apple or Outlook</a><span aria-hidden="true"> · </span><a href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=SPBC%3A+Thursday+Sunset+Pickup&amp;dates=20261210T160000%2F20261210T180000&amp;ctz=America%2FNew_York&amp;location=Crabby+Bill%27s%2C+St.+Pete+Beach%2C+FL&amp;details=Free+pickup%2C+all+levels+welcome.+We+play+until+sunset.%0A%0ASchedule+changes+post+first+in+the+SPBC+WhatsApp+community.+stpeteballers.com&amp;recur=RRULE%3AFREQ%3DWEEKLY%3BBYDAY%3DTH" target="_blank" rel="noopener" aria-label="Add Thursday Sunset Pickup to Google Calendar">Google</a></div></div>
@@ -66,6 +78,12 @@
       <span class="pill pill-free">Free</span>
     </div>
     <p class="form-note" style="margin-top:22px;">Attendance polls and any schedule changes post first in our WhatsApp community.</p>
+    </div>
+    <div class="photo-card photo-tall" style="position:relative;">
+      <img src="photo-north-shore-court4.jpg" width="1200" height="1444" alt="The sticker-covered net post of Court 4 at North Shore Park, with the net running out toward Tampa Bay" loading="lazy">
+      <div class="photo-caption">Court 4 · <span style="color:var(--gold-bright);">North Shore Park</span></div>
+    </div>
+    </div>
   </div>
 </section>
 
